@@ -1,0 +1,556 @@
+{
+    "exportFormatVersion": 2,
+    "exportTime": "2026-08-27 18:00:50",
+    "containerVersion": {
+        "path": "accounts/6369061907/containers/259971583/versions/0",
+        "accountId": "6369061907",
+        "containerId": "259971583",
+        "containerVersionId": "0",
+        "container": {
+            "path": "accounts/6369061907/containers/259971583",
+            "accountId": "6369061907",
+            "containerId": "259971583",
+            "name": "GCM Implementation - Tracker Behavior",
+            "publicId": "GTM-T255HXZN",
+            "usageContext": [
+                "WEB"
+            ],
+            "fingerprint": "1785519713605",
+            "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/6369061907/containers/259971583/workspaces?apiLink=container",
+            "features": {
+                "supportUserPermissions": true,
+                "supportEnvironments": true,
+                "supportWorkspaces": true,
+                "supportGtagConfigs": false,
+                "supportBuiltInVariables": true,
+                "supportClients": false,
+                "supportFolders": true,
+                "supportTags": true,
+                "supportTemplates": true,
+                "supportTriggers": true,
+                "supportVariables": true,
+                "supportVersions": true,
+                "supportZones": true,
+                "supportTransformations": false
+            },
+            "tagIds": [
+                "GTM-T255HXZN"
+            ]
+        },
+        "tag": [
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "tagId": "3",
+                "name": "4.3. ad_user_data Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n  console.log('ad_user_data tag fired successfully'); \n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785519802497",
+                "firingTriggerId": [
+                    "2147479572"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NEEDED",
+                    "consentType": {
+                        "type": "LIST",
+                        "list": [
+                            {
+                                "type": "TEMPLATE",
+                                "value": "ad_user_data"
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "tagId": "5",
+                "name": "4.1. ad_personalization Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n  console.log('ad_personalization tag fired successfully'); \n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785519802527",
+                "firingTriggerId": [
+                    "2147479572"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NEEDED",
+                    "consentType": {
+                        "type": "LIST",
+                        "list": [
+                            {
+                                "type": "TEMPLATE",
+                                "value": "ad_personalization"
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "tagId": "6",
+                "name": "3.2. functionality_storage Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n  console.log('functionality_storage tag fired successfully'); \n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785519802527",
+                "firingTriggerId": [
+                    "2147479572"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NEEDED",
+                    "consentType": {
+                        "type": "LIST",
+                        "list": [
+                            {
+                                "type": "TEMPLATE",
+                                "value": "functionality_storage"
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "tagId": "7",
+                "name": "3.3. personalization_storage Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n  console.log('personalization_storage tag fired successfully'); \n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785519802527",
+                "firingTriggerId": [
+                    "2147479572"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NEEDED",
+                    "consentType": {
+                        "type": "LIST",
+                        "list": [
+                            {
+                                "type": "TEMPLATE",
+                                "value": "personalization_storage"
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "tagId": "10",
+                "name": "1. TrustArc CCM - Consent Mode",
+                "type": "cvt_5RFHV",
+                "priority": {
+                    "type": "INTEGER",
+                    "value": "500"
+                },
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "adStorageId",
+                        "value": "3"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "personalizationStorageId",
+                        "value": "2"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "deployCmpScript",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "analyticsStorageId",
+                        "value": "2"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "functionalityStorageId",
+                        "value": "2"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "impliedConsentSetting",
+                        "value": "us"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "adUserDataId",
+                        "value": "3"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "adPersonalizationId",
+                        "value": "3"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "securityStorageId",
+                        "value": "1"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "waitForUpdate",
+                        "value": "500"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "behaviorCookie",
+                        "value": "{{Tracker Behavior}}"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableUrlPassthrough",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "prefCookie",
+                        "value": "{{Tracker Consent}}"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableAdsRedacted",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableLogging",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "integrateGCM",
+                        "value": "true"
+                    }
+                ],
+                "fingerprint": "1785521327736",
+                "firingTriggerId": [
+                    "2147479572"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_NEEDED"
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "tagId": "11",
+                "name": "0. TrustArc - Event Generation",
+                "type": "html",
+                "priority": {
+                    "type": "INTEGER",
+                    "value": "999"
+                },
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\nvar consentListeners = [];\n\nwindow.addConsentListenerTA = function (callback) {\n  consentListeners.push(callback);\n};\n\nvar onConsentChange = function (consent, behaviour) {\n  consentListeners.forEach(function (callback) {\n    callback(consent, behaviour);\n  });\n};\n  \nvar __dispatched__ = {}; //Map of previously dispatched preference levels\n/*\nFirst step is to register with the CM API to receive callbacks when a preference update\noccurs. You must wait for the CM API (PrivacyManagerAPI object) to exist on the page before\nregistering.\n*/\nvar __i__ = self.postMessage && setInterval(function() {\n    if (self.PrivacyManagerAPI && __i__) {\n        var apiObject = {\n            PrivacyManagerAPI: {\n                action: \"getConsentDecision\",\n                timestamp: new Date().getTime(),\n                self: self.location.host\n            }\n        };\n        self.top.postMessage(JSON.stringify(apiObject), \"*\");\n        __i__ = clearInterval(__i__);\n    }\n}, 50);\n/*\nCallbacks will occur in the form of a PostMessage event. This code listens for the\nappropriately formatted PostMessage event, gets the new consent decision, and then pushes\nthe events into the GTM framework. Once the event is submitted, that consent decision is\nmarked in the 'dispatched' map so it does not occur more than once.\n*/\nself.addEventListener(\"message\", function(e, d) {\n  \n    try {\n        if (e.data && (d = JSON.parse(e.data)) &&\n            (d = d.PrivacyManagerAPI) && d.capabilities &&\n            d.action == \"getConsentDecision\") {\n            \n          console.log(\"On consent changed!\");\n     \n            // Callback function to trigger GCM Template \n            //var notice_behavior = window.truste.eu.bindMap.consentModel;//window.truste.util.readCookie(\"notice_behavior\") || (truste.eu.bindMap.behavior+','+truste.eu.bindMap.behaviorManager);\n          var notice_behavior = window.truste.util.readCookie(\"notice_behavior\") || (truste.eu.bindMap.behavior+','+truste.eu.bindMap.behaviorManager);\n            var cmapi_cookie_privacy = window.truste.util.readCookie(\"cmapi_cookie_privacy\") || '';\n          onConsentChange(cmapi_cookie_privacy, notice_behavior);\n            self.dataLayer && self.dataLayer.push({\"event\":\"Consent Changed\"});\n                \n/*var newDecision =\nself.PrivacyManagerAPI.callApi(\"getGDPRConsentDecision\",\nself.location.host).consentDecision;\n          \nnewDecision && newDecision.forEach(function(label){\nif(!__dispatched__[label]){\nself.dataLayer && self.dataLayer.push({\"event\":\"GDPR Pref Allows \"+label});\n__dispatched__[label] = 1;\n}\n});*/\n            console.log(\"After On consent changed!\");\n          \n        }\n    } catch (xx) {\n       \n    }\n}); \n\nvar _taInterval;\nvar _taAttempts = 0;\nvar _taGoogleTagWasSetLate = function () {\n\n  if(_taAttempts > 50)\n    clearInterval(_taInterval);\n  \n  if(window.google_tag_data && window.google_tag_data.ics && window.google_tag_data.ics.wasSetLate) {\n     console.warn(\"WARNING: Tags are firing before consent is initialized. Please ensure that the consent mode default is initialized before firing tags.\");\n     clearInterval(_taInterval);\n   }\n  \n  _taAttempts++;\n}\n_taInterval = setInterval(_taGoogleTagWasSetLate, 200); \n\n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785521291218",
+                "firingTriggerId": [
+                    "2147479572"
+                ],
+                "teardownTag": [
+                    {
+                        "tagName": "1. TrustArc CCM - Consent Mode",
+                        "stopTeardownOnFailure": true
+                    }
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_NEEDED"
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "tagId": "12",
+                "name": "3.1. analytics_storage Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n  console.log('analytics_storage tag fired successfully'); \n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785519802528",
+                "firingTriggerId": [
+                    "2147479572"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NEEDED",
+                    "consentType": {
+                        "type": "LIST",
+                        "list": [
+                            {
+                                "type": "TEMPLATE",
+                                "value": "analytics_storage"
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "tagId": "13",
+                "name": "4.2. ad_storage Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n  console.log('ad_storage tag fired successfully'); \n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785519802528",
+                "firingTriggerId": [
+                    "2147479572"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NEEDED",
+                    "consentType": {
+                        "type": "LIST",
+                        "list": [
+                            {
+                                "type": "TEMPLATE",
+                                "value": "ad_storage"
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "tagId": "14",
+                "name": "2. security_storage Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n  console.log('security_storage tag fired successfully'); \n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785519802528",
+                "firingTriggerId": [
+                    "2147479572"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NEEDED",
+                    "consentType": {
+                        "type": "LIST",
+                        "list": [
+                            {
+                                "type": "TEMPLATE",
+                                "value": "security_storage"
+                            }
+                        ]
+                    }
+                }
+            }
+        ],
+        "variable": [
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "variableId": "8",
+                "name": "Tracker Consent",
+                "type": "k",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "decodeCookie",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "name",
+                        "value": "cmapi_cookie_privacy"
+                    }
+                ],
+                "fingerprint": "1785519802527",
+                "formatValue": {}
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "variableId": "9",
+                "name": "Tracker Behavior",
+                "type": "k",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "decodeCookie",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "name",
+                        "value": "notice_behavior"
+                    }
+                ],
+                "fingerprint": "1785519825986",
+                "formatValue": {}
+            }
+        ],
+        "builtInVariable": [
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "type": "PAGE_URL",
+                "name": "Page URL"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "type": "PAGE_HOSTNAME",
+                "name": "Page Hostname"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "type": "PAGE_PATH",
+                "name": "Page Path"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "type": "REFERRER",
+                "name": "Referrer"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "type": "EVENT",
+                "name": "Event"
+            }
+        ],
+        "fingerprint": "1787853650422",
+        "tagManagerUrl": "https://tagmanager.google.com/#/versions/accounts/6369061907/containers/259971583/versions/0?apiLink=version",
+        "customTemplate": [
+            {
+                "accountId": "6369061907",
+                "containerId": "259971583",
+                "templateId": "4",
+                "name": "TrustArc CMP (Consent Mode)",
+                "fingerprint": "1785519802497",
+                "templateData": "___TERMS_OF_SERVICE___\n\nBy creating or modifying this file you agree to Google Tag Manager's Community\nTemplate Gallery Developer Terms of Service available at\nhttps://developers.google.com/tag-manager/gallery-tos (or such other URL as\nGoogle may provide), as modified from time to time.\n\n\n___INFO___\n\n{\n  \"type\": \"TAG\",\n  \"id\": \"cvt_5RFHV\",\n  \"version\": 1,\n  \"displayName\": \"TrustArc CMP (Consent Mode)\",\n  \"brand\": {\n    \"id\": \"github.com_trustarc\",\n    \"displayName\": \"trustarc\",\n    \"thumbnail\": \"data:image/jpeg;base64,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\\u003d\"\n  },\n  \"description\": \"Use our template to integrate TrustArc CMP with Google Tag Manager and enable Google Consent Mode on your website.\",\n  \"containerContexts\": [\n    \"WEB\"\n  ]\n}\n\n\n___TEMPLATE_PARAMETERS___\n\n[\n  {\n    \"type\": \"GROUP\",\n    \"name\": \"consentManagerSettings\",\n    \"displayName\": \"Consent Manager Settings\",\n    \"groupStyle\": \"ZIPPY_OPEN\",\n    \"subParams\": [\n      {\n        \"type\": \"CHECKBOX\",\n        \"name\": \"deployCmpScript\",\n        \"checkboxText\": \"Deploy CMP Script using the template\",\n        \"simpleValueType\": true,\n        \"enablingConditions\": [],\n        \"defaultValue\": true,\n        \"subParams\": [\n          {\n            \"type\": \"TEXT\",\n            \"name\": \"cmpID\",\n            \"displayName\": \"CMP ID\",\n            \"simpleValueType\": true,\n            \"help\": \"\",\n            \"enablingConditions\": [\n              {\n                \"paramName\": \"deployCmpScript\",\n                \"paramValue\": true,\n                \"type\": \"EQUALS\"\n              }\n            ],\n            \"valueValidators\": [\n              {\n                \"type\": \"NON_EMPTY\"\n              }\n            ]\n          },\n          {\n            \"type\": \"TEXT\",\n            \"name\": \"additionalParameters\",\n            \"displayName\": \"Additional parameters\",\n            \"simpleValueType\": true,\n            \"enablingConditions\": [\n              {\n                \"paramName\": \"deployCmpScript\",\n                \"paramValue\": true,\n                \"type\": \"EQUALS\"\n              }\n            ],\n            \"canBeEmptyString\": true\n          },\n          {\n            \"type\": \"SELECT\",\n            \"name\": \"cmpType\",\n            \"displayName\": \"CMP Version\",\n            \"selectItems\": [\n              {\n                \"value\": \"pro\",\n                \"displayValue\": \"CCM Pro\"\n              },\n              {\n                \"value\": \"advanced\",\n                \"displayValue\": \"CCM Advanced\"\n              }\n            ],\n            \"simpleValueType\": true,\n            \"enablingConditions\": [\n              {\n                \"paramName\": \"deployCmpScript\",\n                \"paramValue\": true,\n                \"type\": \"EQUALS\"\n              }\n            ]\n          }\n        ],\n        \"help\": \"Check this option if you would like to use this template to deploy the CMP Script.\"\n      }\n    ]\n  },\n  {\n    \"type\": \"GROUP\",\n    \"name\": \"consentModeSettings\",\n    \"displayName\": \"Google Consent Mode Integration\",\n    \"groupStyle\": \"ZIPPY_OPEN\",\n    \"subParams\": [\n      {\n        \"type\": \"CHECKBOX\",\n        \"name\": \"integrateGCM\",\n        \"checkboxText\": \"Integrate CMP with Google Consent Mode\",\n        \"simpleValueType\": true,\n        \"defaultValue\": false,\n        \"subParams\": [\n          {\n            \"type\": \"TEXT\",\n            \"name\": \"impliedConsentSetting\",\n            \"displayName\": \"Implied Consent Settings\",\n            \"simpleValueType\": true,\n            \"enablingConditions\": [\n              {\n                \"paramName\": \"integrateGCM\",\n                \"paramValue\": true,\n                \"type\": \"EQUALS\"\n              }\n            ],\n            \"help\": \"Specify the regions that should be treated with an opt-out experience based on consent behavior (granted by default). Multiple values can be separated by commas (e.g., us, eu). Use \\u0027none\\u0027 for unprovisioned countries. Ensure region codes are aligned with your Cookie Consent Manager Settings. This represents the location code present on the notice_behavior cookie or the new JS variable truste.eu.bindMap.consentModel. When using the \\\"Consent Model\\\" for the consent behavior, the recommended value for this field is opt-out.\",\n            \"valueValidators\": []\n          },\n          {\n            \"type\": \"GROUP\",\n            \"name\": \"consentTypes\",\n            \"displayName\": \"Consent Types Mapping\",\n            \"groupStyle\": \"ZIPPY_OPEN\",\n            \"subParams\": [\n              {\n                \"type\": \"LABEL\",\n                \"name\": \"label1\",\n                \"displayName\": \"Map each consent type below to the desired bucket ID on your CMP. As an example, if you have three buckets (Required\\u003d1, Functional\\u003d2 and Advertising\\u003d3), you should add three to the consent types that you would like to be granted when the user opts-in to Advertising.\"\n              },\n              {\n                \"type\": \"TEXT\",\n                \"name\": \"adPersonalizationId\",\n                \"displayName\": \"ad_personalization\",\n                \"simpleValueType\": true,\n                \"valueValidators\": [],\n                \"enablingConditions\": [],\n                \"help\": \"Sets consent for personalized advertising.\",\n                \"canBeEmptyString\": true\n              },\n              {\n                \"type\": \"TEXT\",\n                \"name\": \"adStorageId\",\n                \"displayName\": \"ad_storage\",\n                \"simpleValueType\": true,\n                \"valueValidators\": [],\n                \"enablingConditions\": [\n                  {\n                    \"paramName\": \"integrateGCM\",\n                    \"paramValue\": true,\n                    \"type\": \"EQUALS\"\n                  }\n                ],\n                \"help\": \"Enables storage, such as cookies (web) or device identifiers (apps), related to advertising.\",\n                \"canBeEmptyString\": true\n              },\n              {\n                \"type\": \"TEXT\",\n                \"name\": \"adUserDataId\",\n                \"displayName\": \"ad_user_data\",\n                \"simpleValueType\": true,\n                \"valueValidators\": [],\n                \"enablingConditions\": [\n                  {\n                    \"paramName\": \"integrateGCM\",\n                    \"paramValue\": true,\n                    \"type\": \"EQUALS\"\n                  }\n                ],\n                \"help\": \"Sets consent for sending user data to Google for online advertising purposes.\",\n                \"canBeEmptyString\": true\n              },\n              {\n                \"type\": \"TEXT\",\n                \"name\": \"analyticsStorageId\",\n                \"displayName\": \"analytics_storage\",\n                \"simpleValueType\": true,\n                \"valueValidators\": [],\n                \"enablingConditions\": [\n                  {\n                    \"paramName\": \"integrateGCM\",\n                    \"paramValue\": true,\n                    \"type\": \"EQUALS\"\n                  }\n                ],\n                \"help\": \"Enables storage, such as cookies (web) or device identifiers (apps), related to analytics, for example, visit duration.\",\n                \"canBeEmptyString\": true\n              },\n              {\n                \"type\": \"TEXT\",\n                \"name\": \"functionalityStorageId\",\n                \"displayName\": \"functionality_storage\",\n                \"simpleValueType\": true,\n                \"valueValidators\": [],\n                \"enablingConditions\": [\n                  {\n                    \"paramName\": \"integrateGCM\",\n                    \"paramValue\": true,\n                    \"type\": \"EQUALS\"\n                  }\n                ],\n                \"help\": \"Enables storage that supports the functionality of the website or app, for example, language settings.\",\n                \"canBeEmptyString\": true\n              },\n              {\n                \"type\": \"TEXT\",\n                \"name\": \"personalizationStorageId\",\n                \"displayName\": \"personalization_storage\",\n                \"simpleValueType\": true,\n                \"valueValidators\": [],\n                \"enablingConditions\": [\n                  {\n                    \"paramName\": \"integrateGCM\",\n                    \"paramValue\": true,\n                    \"type\": \"EQUALS\"\n                  }\n                ],\n                \"help\": \"Enables storage related to personalization, for example, video recommendations.\",\n                \"canBeEmptyString\": true\n              },\n              {\n                \"type\": \"TEXT\",\n                \"name\": \"securityStorageId\",\n                \"displayName\": \"security_storage\",\n                \"simpleValueType\": true,\n                \"valueValidators\": [],\n                \"enablingConditions\": [\n                  {\n                    \"paramName\": \"integrateGCM\",\n                    \"paramValue\": true,\n                    \"type\": \"EQUALS\"\n                  }\n                ],\n                \"help\": \"Enables storage related to security such as authentication functionality, fraud prevention, and other user protection.\",\n                \"canBeEmptyString\": true\n              }\n            ],\n            \"enablingConditions\": [\n              {\n                \"paramName\": \"integrateGCM\",\n                \"paramValue\": true,\n                \"type\": \"EQUALS\"\n              }\n            ],\n            \"help\": \"Map each consent type below to the desired bucket ID on your CMP. As an example, if you have three buckets (Required\\u003d1, Functional\\u003d2 and Advertising\\u003d3), you should add three to the consent types that you would like to be granted when the user opts-in to Advertising.\"\n          },\n          {\n            \"type\": \"SELECT\",\n            \"name\": \"prefCookie\",\n            \"displayName\": \"Preferences Cookie\",\n            \"macrosInSelect\": true,\n            \"selectItems\": [],\n            \"simpleValueType\": true,\n            \"valueValidators\": [\n              {\n                \"type\": \"NON_EMPTY\"\n              }\n            ],\n            \"enablingConditions\": [\n              {\n                \"paramName\": \"integrateGCM\",\n                \"paramValue\": true,\n                \"type\": \"EQUALS\"\n              }\n            ],\n            \"help\": \"Variable mapping the preferences cookie (cmapi_cookie_privacy)\"\n          },\n          {\n            \"type\": \"SELECT\",\n            \"name\": \"behaviorCookie\",\n            \"displayName\": \"Behavior Cookie\",\n            \"selectItems\": [],\n            \"simpleValueType\": true,\n            \"valueValidators\": [\n              {\n                \"type\": \"NON_EMPTY\"\n              }\n            ],\n            \"enablingConditions\": [\n              {\n                \"paramName\": \"integrateGCM\",\n                \"paramValue\": true,\n                \"type\": \"EQUALS\"\n              }\n            ],\n            \"macrosInSelect\": true,\n            \"help\": \"Variable mapping the behavior cookie (notice_behavior)\"\n          },\n          {\n            \"type\": \"GROUP\",\n            \"name\": \"settings\",\n            \"displayName\": \"Additional Settings\",\n            \"groupStyle\": \"ZIPPY_OPEN\",\n            \"subParams\": [\n              {\n                \"type\": \"CHECKBOX\",\n                \"name\": \"enableAdsRedacted\",\n                \"checkboxText\": \"Redact Ads data\",\n                \"simpleValueType\": true,\n                \"help\": \"When ads_data_redaction is true and ad_storage is denied, ad click identifiers sent in network requests by Google Ads and Floodlight tags will be redacted. Network requests will also be sent through a cookieless domain.\"\n              },\n              {\n                \"type\": \"CHECKBOX\",\n                \"name\": \"enableUrlPassthrough\",\n                \"checkboxText\": \"Enable URL Passthrough\",\n                \"simpleValueType\": true,\n                \"help\": \"When a user lands on your website after clicking an ad, information about the ad may be appended to your landing page URLs as a query parameter. In order to improve conversion accuracy, this information is usually stored in first-party cookies on your domain.  However, if ad_storage is set to denied, this information will not be stored locally. To improve ad click measurement quality when ad_storage is denied, you can optionally elect to pass information about ad clicks through URL parameters across pages using URL passthrough.  Similarly, if analytics_storage is set to denied, URL passthrough can be used to send event and session-based analytics (including conversions) without cookies across pages.  The following conditions must be met in order to use URL passthrough:  Your Google tag is consent-aware and present on the page. The advertiser has enabled the URL passthrough feature. Consent mode is implemented on the page. The outgoing link refers to the same domain as the current page\\u0027s domain. A GCLID or DCLID is present in the URL (Google Ads and Floodlight tags only)\"\n              },\n              {\n                \"type\": \"TEXT\",\n                \"name\": \"waitForUpdate\",\n                \"displayName\": \"Wait for update\",\n                \"simpleValueType\": true,\n                \"defaultValue\": 500,\n                \"enablingConditions\": [\n                  {\n                    \"paramName\": \"integrateGCM\",\n                    \"paramValue\": true,\n                    \"type\": \"EQUALS\"\n                  }\n                ],\n                \"help\": \"If your CMP loads asynchronously, it might not always run before your Google Tags. To handle such situations, specify wait_for_update along with a millisecond value to control how long to wait before data is sent.\",\n                \"valueValidators\": [\n                  {\n                    \"type\": \"NON_EMPTY\"\n                  },\n                  {\n                    \"type\": \"NON_NEGATIVE_NUMBER\"\n                  }\n                ]\n              }\n            ],\n            \"enablingConditions\": [\n              {\n                \"paramName\": \"integrateGCM\",\n                \"paramValue\": true,\n                \"type\": \"EQUALS\"\n              }\n            ]\n          }\n        ],\n        \"help\": \"Check this option if you would like to use this template to integrate with Google Consent Mode.\"\n      }\n    ]\n  },\n  {\n    \"type\": \"CHECKBOX\",\n    \"name\": \"enableLogging\",\n    \"checkboxText\": \"Enable Logging\",\n    \"simpleValueType\": true\n  }\n]\n\n\n___SANDBOXED_JS_FOR_WEB_TEMPLATE___\n\nconst log = require('logToConsole');\nconst setDefaultConsentState = require('setDefaultConsentState');\nconst updateConsentState = require('updateConsentState');\nconst callInWindow = require('callInWindow');\nconst gtagSet = require('gtagSet');\nconst injectScript = require('injectScript');\nconst JSON = require('JSON');\nconst queryPermission = require('queryPermission');\nconst addConsentListener = require('addConsentListener');\nconst createQueue = require('createQueue');\nconst dataLayerPush = createQueue('dataLayer');\nconst copyFromWindow = require('copyFromWindow');\nconst dataLayer = copyFromWindow('dataLayer');\nconst addEventCallback = require('addEventCallback');\nconst makeInteger = require('makeInteger');\n\n//Consent Mode Status\nconst ConsentType = {\n    DENIED: 'denied',\n    GRANTED: 'granted'\n};\n\n//TrustArc CMP Version\nconst ProductType = {\n    PRO: 'pro',\n    ADVANCED: 'advanced'\n};\n\n//Helper Functions\nconst Log = (message, extra) => {\n  if (data.enableLogging) {\n    message = \"[TrustArc GTM Template]: \" + message;\n    log(message, extra || '');\n  }\n};\nconst isDefined = (s) => {\n  return typeof(s) !== 'undefined' && s !== null && s.length > 0;\n};\n\nconst convertBooleanToGrantedOrDenied = (boolean) => boolean ? ConsentType.GRANTED : ConsentType.DENIED;\n\nconst insertConsentState = (id, consentStates, consentTypeName, isDefault, defaultGranted, prefCookie) => {\n  if (id === undefined || id === \"\" || id <= -1) {\n    Log(\"No Category Mapping found for \" + consentTypeName +\". Skipping.\");\n    return;\n  }\n  var granted;\n  if (id == 1) {\n    granted = true;\n  } else if (isDefault) {\n    granted = defaultGranted;\n  } else {\n    granted = prefCookie && prefCookie.indexOf(id) > -1;\n  }\n  consentStates[consentTypeName] = convertBooleanToGrantedOrDenied(granted);\n};\n\nconst getConsentState = (prefCookie, isDefault, defaultGranted) => {\n  var consentStates = {};\n  insertConsentState(data.adPersonalizationId, consentStates, \"ad_personalization\", isDefault, defaultGranted, prefCookie);\n  insertConsentState(data.adStorageId, consentStates, \"ad_storage\", isDefault, defaultGranted, prefCookie);\n  insertConsentState(data.adUserDataId, consentStates, \"ad_user_data\", isDefault, defaultGranted, prefCookie);\n  insertConsentState(data.analyticsStorageId, consentStates, \"analytics_storage\", isDefault, defaultGranted, prefCookie);\n  insertConsentState(data.functionalityStorageId, consentStates, \"functionality_storage\", isDefault, defaultGranted, prefCookie);\n  insertConsentState(data.personalizationStorageId, consentStates, \"personalization_storage\", isDefault, defaultGranted, prefCookie);\n  insertConsentState(data.securityStorageId, consentStates, \"security_storage\", isDefault, defaultGranted, prefCookie);\n  return consentStates;\n};\n\nconst hasGtagMapping =  (boolean) => {\n  let gcm = copyFromWindow(\"truste.eu.bindMap.feat.gcm\");\n  let gtag = copyFromWindow(\"gtag\");\n  Log (\"gcm: \",gcm);\n  return typeof(gtag) != 'undefined' && gcm != undefined && (gcm.adPersonalization > -1 || gcm.adUserData > -1 || gcm.ads > -1 || gcm.analytics > -1 || gcm.functionality > -1 || gcm.personalization > -1 || gcm.security > -1);\n};\n\nconst hasIabEnabled = () => {\n    callInWindow(\"truste.eu.hasGcmIabEnabled\");\n};\n\nconst hostName = 'https://consent.trustarc.com';\nconst getCCMProScriptUrl = (cmID, product, additionalParameters) => {\n    return {\n        ccm: hostName+\"/v2/notice/\" + cmID\n    };\n};\n\nconst getCCMAdvancedScriptUrl = (cmID, product, additionalParameters) => {\n    return {\n        ccm: hostName+\"/notice?domain=\" + cmID + additionalParameters\n    };\n};\n\nconst getCCMScriptUrl = (cmID, product, additionalParameters) => {\n    if (product === ProductType.PRO) return getCCMProScriptUrl(cmID, product, additionalParameters);\n\n    return getCCMAdvancedScriptUrl(cmID, product, additionalParameters);\n};\n\nconst getDefaultGranted = (behaviorCookie) => {\n  const impliedConsentSetting = isDefined(data.impliedConsentSetting) ? data.impliedConsentSetting.split(',') : [];\n  return !!(behaviorCookie && impliedConsentSetting.some(( ics => ics && behaviorCookie.indexOf(ics.toLowerCase()) > -1)));\n};\n\nconst defaultConsent = (behaviorCookie) => {\n  hasIabEnabled();\n  let existingConsent = isDefined(data.prefCookie);\n  if (!hasDefaultConsent && (existingConsent || isDefined(behaviorCookie))) {\n    const impliedConsentSetting = isDefined(data.impliedConsentSetting) ? data.impliedConsentSetting.split(',') : [];\n    let defaultGranted = getDefaultGranted(behaviorCookie);\n\n    Log(\"Existing consent: \" + existingConsent);\n    Log(\"Implied location: \" + defaultGranted);\n    Log(\"impliedConsentSetting: \" + impliedConsentSetting);\n    Log(\"Enable unprovisioned: \" + data.enableUnprovisioned);\n    Log(\"behaviorCookie: \" + behaviorCookie);\n    Log(\"defaultGranted: \" + defaultGranted);\n\n    const consentState = getConsentState(data.prefCookie, !existingConsent, defaultGranted);\n\n    if(data.waitForUpdate > 0){\n      consentState.wait_for_update = makeInteger(data.waitForUpdate);\n      Log(JSON.stringify(consentState));\n    }\n\n    Log(\"Default Consent State: \" + JSON.stringify(consentState));\n\n    setDefaultConsentState(consentState);\n    hasDefaultConsent = true;\n  }\n};\n\nconst onScriptInjectSucess = () => { Log(\"Successfully injected the CCM Script\"); data.gtmOnSuccess(); };\nconst onScriptInjectError = () => { Log(\"Failed to injected the CCM Script\"); data.gtmOnFailure(); };\n\nconst tagsFiredBeforeDefaultConsentError = () => {\n  Log(\"WARNING: Tags are firing before consent is initialized. Please ensure that the consent mode default is initialized before firing tags.\");\n};\n\nconst checkDatalayerForDefaultConsent = () => {\n  for(var i = 0; i < dataLayer.length; i++) {\n    Log(JSON.stringify(dataLayer[i]));\n    if (dataLayer[i].length > 0) {\n      for (var j = 0; j < dataLayer[i].length; j++) {\n        if(dataLayer[i][j] == 'consent') {\n          return;\n        } else if (dataLayer[i][j] == 'event' || dataLayer[i][j] == 'config') {\n          tagsFiredBeforeDefaultConsentError();\n          return;\n        }\n      }\n    }\n  }\n};\n\n// Script start\n// ---------------------\n\nLog(\"Data: \" + JSON.stringify(data));\ngtagSet({\n  'developer_id.dNTIxZG': true,\n  'ads_data_redaction': data.enableAdsRedacted,\n  'url_passthrough': data.enableUrlPassthrough\n});\n\nlet hasDefaultConsent = false;\n\n//Inject CMP Code\nLog(\"Deploy CMP Script: \" + data.deployCmpScript);\nif (data.deployCmpScript) {\n  const cmID = data.cmpID;\n  const additionalParameters = data.additionalParameters;\n  const product = data.cmpType;\n  const ccmScriptURLs = getCCMScriptUrl(cmID, product, additionalParameters);\n  if (queryPermission('inject_script', hostName)){\n    Log('permission granted to load JS');\n    injectScript(ccmScriptURLs.ccm, onScriptInjectSucess, onScriptInjectError);\n  } else {\n    data.gtmOnFailure();\n  }\n}\n\n//Integrate GCM\nLog(\"Integrate with Google Consent Mode: \" + data.integrateGCM);\n\nif (data.integrateGCM) {\n  defaultConsent(data.behaviorCookie);\n\n  Log(\"Before call in window\");\n\n  callInWindow('addConsentListenerTA', function (prefCookie, behaviorCookie) {\n    Log(\"Callback executed!!\");\n    if (hasGtagMapping()) {\n      Log (\"gtag mapping found. Skipping template consent update.\");\n      return;\n    }\n    if (!hasDefaultConsent) {\n      defaultConsent(behaviorCookie);\n    } else if (isDefined(prefCookie)) {\n      var defaultGranted = behaviorCookie && getDefaultGranted(behaviorCookie);\n      var cs = getConsentState(prefCookie, false, defaultGranted);\n      updateConsentState(cs);\n\n      Log(\"Updated consent state: \" + JSON.stringify(cs));\n      Log(\"Updated prefCookie: \" + prefCookie);\n      Log(\"Updated behaviorCookie: \" + behaviorCookie);\n    } else {\n      Log(\"Invalid prefCookie: \" + prefCookie);\n    }\n  });\n} else {\n  Log(\"Google Consent Mode Integration is Not Enabled\");\n}\n\nif (data.enableLogging) { // if logging is enabled, add checking for default consent\n  addEventCallback(function(ctid, eventData){\n    checkDatalayerForDefaultConsent();\n  });\n\n\n  Log(JSON.stringify(dataLayer));\n  if (!hasDefaultConsent) {\n    tagsFiredBeforeDefaultConsentError();\n  } else {\n    checkDatalayerForDefaultConsent();\n  }\n}\nLog(\"Template Script end\");\n// Script End\n// ---------------------\n\n\n\n// Call data.gtmOnSuccess when the tag is finished.\ndata.gtmOnSuccess();\n\n\n___WEB_PERMISSIONS___\n\n[\n  {\n    \"instance\": {\n      \"key\": {\n        \"publicId\": \"logging\",\n        \"versionId\": \"1\"\n      },\n      \"param\": [\n        {\n          \"key\": \"environments\",\n          \"value\": {\n            \"type\": 1,\n            \"string\": \"all\"\n          }\n        }\n      ]\n    },\n    \"clientAnnotations\": {\n      \"isEditedByUser\": true\n    },\n    \"isRequired\": true\n  },\n  {\n    \"instance\": {\n      \"key\": {\n        \"publicId\": \"access_consent\",\n        \"versionId\": \"1\"\n      },\n      \"param\": [\n        {\n          \"key\": \"consentTypes\",\n          \"value\": {\n            \"type\": 2,\n            \"listItem\": [\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"consentType\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"ad_storage\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"consentType\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"analytics_storage\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"consentType\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"functionality_storage\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"consentType\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"personalization_storage\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"consentType\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"security_storage\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"consentType\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"ad_personalization\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"consentType\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"ad_user_data\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  }\n                ]\n              }\n            ]\n          }\n        }\n      ]\n    },\n    \"clientAnnotations\": {\n      \"isEditedByUser\": true\n    },\n    \"isRequired\": true\n  },\n  {\n    \"instance\": {\n      \"key\": {\n        \"publicId\": \"write_data_layer\",\n        \"versionId\": \"1\"\n      },\n      \"param\": [\n        {\n          \"key\": \"keyPatterns\",\n          \"value\": {\n            \"type\": 2,\n            \"listItem\": [\n              {\n                \"type\": 1,\n                \"string\": \"developer_id.dNTIxZG\"\n              },\n              {\n                \"type\": 1,\n                \"string\": \"ads_data_redaction\"\n              },\n              {\n                \"type\": 1,\n                \"string\": \"url_passthrough\"\n              }\n            ]\n          }\n        }\n      ]\n    },\n    \"clientAnnotations\": {\n      \"isEditedByUser\": true\n    },\n    \"isRequired\": true\n  },\n  {\n    \"instance\": {\n      \"key\": {\n        \"publicId\": \"access_globals\",\n        \"versionId\": \"1\"\n      },\n      \"param\": [\n        {\n          \"key\": \"keys\",\n          \"value\": {\n            \"type\": 2,\n            \"listItem\": [\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"key\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"execute\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"addConsentListenerTA\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"key\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"execute\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"dataLayer\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"key\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"execute\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"truste.eu.bindMap.feat.gcm\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"key\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"execute\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"gtag\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"key\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"execute\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"truste.eu.bindMap.feat.iab\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  }\n                ]\n              },\n              {\n                \"type\": 3,\n                \"mapKey\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"key\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"read\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"write\"\n                  },\n                  {\n                    \"type\": 1,\n                    \"string\": \"execute\"\n                  }\n                ],\n                \"mapValue\": [\n                  {\n                    \"type\": 1,\n                    \"string\": \"truste.eu.hasGcmIabEnabled\"\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": false\n                  },\n                  {\n                    \"type\": 8,\n                    \"boolean\": true\n                  }\n                ]\n              }\n            ]\n          }\n        }\n      ]\n    },\n    \"clientAnnotations\": {\n      \"isEditedByUser\": true\n    },\n    \"isRequired\": true\n  },\n  {\n    \"instance\": {\n      \"key\": {\n        \"publicId\": \"inject_script\",\n        \"versionId\": \"1\"\n      },\n      \"param\": [\n        {\n          \"key\": \"urls\",\n          \"value\": {\n            \"type\": 2,\n            \"listItem\": [\n              {\n                \"type\": 1,\n                \"string\": \"https://consent.trustarc.com/*\"\n              }\n            ]\n          }\n        }\n      ]\n    },\n    \"clientAnnotations\": {\n      \"isEditedByUser\": true\n    },\n    \"isRequired\": true\n  },\n  {\n    \"instance\": {\n      \"key\": {\n        \"publicId\": \"read_event_metadata\",\n        \"versionId\": \"1\"\n      },\n      \"param\": []\n    },\n    \"isRequired\": true\n  }\n]\n\n\n___TESTS___\n\nscenarios: []\n\n\n___NOTES___\n\nCreated on 12/18/2023, 4:42:43 PM\n\n\n",
+                "galleryReference": {
+                    "host": "github.com",
+                    "owner": "trustarc",
+                    "repository": "trustarc-cmp-gcm-template",
+                    "version": "022dec3c0c5434aaae52b5c5531937e50687106e",
+                    "signature": "4c6391f157371e201985a00dea6af67a58e79182f29b66bf3f100d751ccecad6",
+                    "galleryTemplateId": "5RFHV"
+                }
+            }
+        ]
+    }
+}
