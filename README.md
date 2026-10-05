@@ -15,22 +15,24 @@
 
 ## 🔍 Contents
 
-<b>&#9484;&nbsp;gtm-gcm-private</b><br>
-&#9500;&#9472;&nbsp;Guides - GTM Integration<br>
+<b>&#9484;&nbsp;ccm-gtm-sample</b><br>
+&#9500;&#9472;&nbsp;Containers<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Google Consent Mode<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;GCM Implementation - Consent Model.json<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;GCM Implementation - Consent Model + Deploy.json<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;GCM Implementation - Tracker Behavior.json<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;GCM Implementation - Tracker Behavior + Deploy.json<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9492;&#9472;&nbsp;README.md<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Standard<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;README.md<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Standard Implementation - Consent Model.json<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9492;&#9472;&nbsp;Standard Implementation - Tracker Behavior.json<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9492;&#9472;&nbsp;README.md<br>
+&#9500;&#9472;&nbsp;Documentation<br>
 &#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Cookie Consent Manager - GTM Integration Guide.pdf<br>
 &#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Cookie Consent Manager - Google Consent Mode Diagnostics FAQ.pdf<br>
 &#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Cookie Consent Manager - Google Consent Mode Implementation Guide.pdf<br>
 &#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9492;&#9472;&nbsp;README.md<br>
-&#9500;&#9472;&nbsp;Implementation - GCM<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;GCM Implementation - Consent Model + Deploy CMP.json<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;GCM Implementation - Consent Model.json<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;GCM Implementation - Tracker Behavior + Deploy CMP.json<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;GCM Implementation - Tracker Behavior.json<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9492;&#9472;&nbsp;README.md<br>
-&#9500;&#9472;&nbsp;Implementation - Standard<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;README.md<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Standard Implementation - Consent Model.json<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9492;&#9472;&nbsp;Standard Implementation - Tracker Behavior.json<br>
 &#9492;&#9472;&nbsp;README.md <i>(this file)</i><br>
 
 ## 📄 Documentation
