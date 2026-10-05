@@ -29,9 +29,9 @@
 &#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9492;&#9472;&nbsp;Standard Implementation - Tracker Behavior.json<br>
 &#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9492;&#9472;&nbsp;README.md<br>
 &#9500;&#9472;&nbsp;Documentation<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Cookie Consent Manager - GTM Integration Guide.pdf<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Cookie Consent Manager - Google Consent Mode Diagnostics FAQ.pdf<br>
-&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Cookie Consent Manager - Google Consent Mode Implementation Guide.pdf<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Cookie Consent Manager - GTM Google Consent Mode Diagnostics FAQ.pdf<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Cookie Consent Manager - GTM Google Consent Mode Implementation Guide.pdf<br>
+&#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9500;&#9472;&nbsp;Cookie Consent Manager - GTM Standard Implementation Guide.pdf<br>
 &#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9492;&#9472;&nbsp;README.md<br>
 &#9492;&#9472;&nbsp;README.md <i>(this file)</i><br>
 
@@ -41,29 +41,29 @@
 
 <details>
 
-<summary><b>Cookie Consent Manager - GTM Integration Guide.pdf</b></summary><br>
+<summary><b>Cookie Consent Manager - GTM Standard Implementation Guide.pdf</b></summary><br>
 
 This is TrustArc's Standard GTM integration guide, leveraging cookie or JavaScript value based Firing Triggers logic for managing Tags.<br>
 
-<b>Link:</b> [Standard GTM Integration Guide](https://github.com/rat-trustarc/gtm-gcm-private/blob/main/Guides%20-%20GTM%20Integration/Cookie%20Consent%20Manager%20-%20GTM%20Integration%20Guide.pdf)<br>
+<b>Link:</b> [Standard Implementation Guide](https://github.com/rat-trustarc/ccm-gtm-sample/blob/8c7f4b5557a0903e2f21a8bdab83607e47a52f53/Documentation/Cookie%20Consent%20Manager%20-%20GTM%20Standard%20Implementation%20Guide.pdf)<br>
 
 </details>
 <details>
 
-<summary><b>Cookie Consent Manager - Google Consent Mode Implementation Guide.pdf</b></summary><br>
+<summary><b>Cookie Consent Manager - GTM Google Consent Mode Implementation Guide.pdf</b></summary><br>
 
 This is TrustArc's GCM GTM integration guide, leveraging the publicly available template for mapping GCM's Consent Types to CCM's consent categories for managing Tags.<br>
 
-<b>Link:</b> [GCM GTM Integration Guide](https://github.com/rat-trustarc/ccm-gtm-sample/blob/46d51f56a52de40b42bf491393f3de1618e92669/Documentation/Cookie%20Consent%20Manager%20-%20Google%20Consent%20Mode%20Implementation%20Guide.pdf)<br>
+<b>Link:</b> [Google Consent Mode Implementation Guide](https://github.com/rat-trustarc/ccm-gtm-sample/blob/8c7f4b5557a0903e2f21a8bdab83607e47a52f53/Documentation/Cookie%20Consent%20Manager%20-%20GTM%20Google%20Consent%20Mode%20Implementation%20Guide.pdf)<br>
 
 </details>
 <details>
 
-<summary><b>Cookie Consent Manager - Google Consent Mode Diagnostics FAQ.pdf</b></summary><br>
+<summary><b>Cookie Consent Manager - GTM Google Consent Mode Diagnostics FAQ.pdf</b></summary><br>
 
 This is TrustArc's GCM Diagnostics guide, provided as an accessible means to troubleshoot the integration.<br>
 
-<b>Link:</b> [Google Consent Mode Diagnostics FAQ](https://github.com/rat-trustarc/ccm-gtm-sample/blob/46d51f56a52de40b42bf491393f3de1618e92669/Documentation/Cookie%20Consent%20Manager%20-%20Google%20Consent%20Mode%20Diagnostics%20FAQ.pdf)<br>
+<b>Link:</b> [Google Consent Mode Diagnostics FAQ](https://github.com/rat-trustarc/ccm-gtm-sample/blob/8c7f4b5557a0903e2f21a8bdab83607e47a52f53/Documentation/Cookie%20Consent%20Manager%20-%20GTM%20Google%20Consent%20Mode%20Diagnostics%20FAQ.pdf)<br>
 
 </details>
 
