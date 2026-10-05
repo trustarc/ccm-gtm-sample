@@ -1,0 +1,585 @@
+{
+    "exportFormatVersion": 2,
+    "exportTime": "2026-08-27 18:01:45",
+    "containerVersion": {
+        "path": "accounts/6369061907/containers/259975088/versions/0",
+        "accountId": "6369061907",
+        "containerId": "259975088",
+        "containerVersionId": "0",
+        "container": {
+            "path": "accounts/6369061907/containers/259975088",
+            "accountId": "6369061907",
+            "containerId": "259975088",
+            "name": "Standard Implementation - Tracker Behavior",
+            "publicId": "GTM-KHK372DM",
+            "usageContext": [
+                "WEB"
+            ],
+            "fingerprint": "1785519777059",
+            "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/6369061907/containers/259975088/workspaces?apiLink=container",
+            "features": {
+                "supportUserPermissions": true,
+                "supportEnvironments": true,
+                "supportWorkspaces": true,
+                "supportGtagConfigs": false,
+                "supportBuiltInVariables": true,
+                "supportClients": false,
+                "supportFolders": true,
+                "supportTags": true,
+                "supportTemplates": true,
+                "supportTriggers": true,
+                "supportVariables": true,
+                "supportVersions": true,
+                "supportZones": true,
+                "supportTransformations": false
+            },
+            "tagIds": [
+                "GTM-KHK372DM"
+            ]
+        },
+        "tag": [
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "tagId": "9",
+                "name": "3. X Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n  console.log('X Tag fired successfully'); \n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785520515093",
+                "firingTriggerId": [
+                    "7",
+                    "2147479572"
+                ],
+                "blockingTriggerId": [
+                    "8",
+                    "5"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "tagId": "11",
+                "name": "0. TrustArc - Event Generation",
+                "type": "html",
+                "priority": {
+                    "type": "INTEGER",
+                    "value": "999"
+                },
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\nvar __dispatched__ = {}; //Map of previously dispatched preference levels\n/*\nFirst step is to register with the CM API to receive callbacks when a preference update occurs.\nYou must wait for the CM API (PrivacyManagerAPI object) to exist on the page before registering.\n*/\nvar __i__ = self.postMessage && setInterval(function() {\n    if (self.PrivacyManagerAPI && __i__) {\n        var apiObject = {\n            PrivacyManagerAPI: {\n                action: \"getConsentDecision\",\n                timestamp: new Date().getTime(),\n                self: self.location.host\n            }\n        };\n        self.top.postMessage(JSON.stringify(apiObject), \"*\");\n        __i__ = clearInterval(__i__);\n    }\n}, 50);\n/*\nCallbacks will occur in the form of a PostMessage event. This code listens for the appropriately\nformatted PostMessage event, gets the new consent decision, and then pushes the events into the\nGTM framework. Once the event is submitted, that consent decision is marked in the 'dispatched'\nmap so it does not occur more than once.\n*/\nself.addEventListener(\"message\", function(e, d) {\n    try {\n        if (e.data && (d = JSON.parse(e.data)) &&\n            (d = d.PrivacyManagerAPI) && d.capabilities && d.action == \"getConsentDecision\") {\n            var newDecision =\n                self.PrivacyManagerAPI.callApi(\"getGDPRConsentDecision\",\n                    self.location.host).consentDecision;\n            newDecision && newDecision.forEach(function(label) {\n                if (!__dispatched__[label]) {\n                    self.dataLayer && self.dataLayer.push({\n                        \"event\": \"GDPR Pref Allows \" + label\n                    });\n                    __dispatched__[label] = 1;\n                }\n            });\n        }\n    } catch (xx) {\n        /** not a cm api message **/\n    }\n});\n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785520515094",
+                "firingTriggerId": [
+                    "2147479572"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "tagId": "13",
+                "name": "1. Functional Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n  console.log('Functional Tag fired successfully'); \n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785520515094",
+                "firingTriggerId": [
+                    "6",
+                    "2147479572"
+                ],
+                "blockingTriggerId": [
+                    "12",
+                    "5"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "tagId": "15",
+                "name": "2. Advertising Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n  console.log('Advertising Tag fired successfully'); \n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1785520515094",
+                "firingTriggerId": [
+                    "10",
+                    "2147479572"
+                ],
+                "blockingTriggerId": [
+                    "14",
+                    "5"
+                ],
+                "tagFiringOption": "ONCE_PER_LOAD",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            }
+        ],
+        "trigger": [
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "triggerId": "5",
+                "name": "Block Trigger - No Preferences",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ".*"
+                            }
+                        ]
+                    }
+                ],
+                "filter": [
+                    {
+                        "type": "CONTAINS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Tracker Consent}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "permit"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CONTAINS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Tracker Behavior}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "eu"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1785520621532"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "triggerId": "6",
+                "name": "Allow Trigger - Level 2 Consent",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "GDPR Pref Allows 2"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1785520515093"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "triggerId": "7",
+                "name": "Allow Trigger - Level X Consent",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "GDPR Pref Allows X"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1785520515093"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "triggerId": "8",
+                "name": "Block Trigger - Level X Consent",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ".*"
+                            }
+                        ]
+                    }
+                ],
+                "filter": [
+                    {
+                        "type": "CONTAINS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Tracker Consent}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "X"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CONTAINS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Tracker Consent}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "permit"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1785520515093"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "triggerId": "10",
+                "name": "Allow Trigger - Level 3 Consent",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "GDPR Pref Allows 3"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1785520515094"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "triggerId": "12",
+                "name": "Block Trigger - Level 2 Consent",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ".*"
+                            }
+                        ]
+                    }
+                ],
+                "filter": [
+                    {
+                        "type": "CONTAINS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Tracker Consent}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "2"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CONTAINS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Tracker Consent}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "permit"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1785520515094"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "triggerId": "14",
+                "name": "Block Trigger - Level 3 Consent",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ".*"
+                            }
+                        ]
+                    }
+                ],
+                "filter": [
+                    {
+                        "type": "CONTAINS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Tracker Consent}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "3"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CONTAINS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Tracker Consent}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "permit"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1785520515094"
+            }
+        ],
+        "variable": [
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "variableId": "3",
+                "name": "Tracker Consent",
+                "type": "k",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "decodeCookie",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "name",
+                        "value": "cmapi_cookie_privacy"
+                    }
+                ],
+                "fingerprint": "1785520515093",
+                "formatValue": {}
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "variableId": "4",
+                "name": "Tracker Behavior",
+                "type": "k",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "decodeCookie",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "name",
+                        "value": "notice_behavior"
+                    }
+                ],
+                "fingerprint": "1785520545823",
+                "formatValue": {}
+            }
+        ],
+        "builtInVariable": [
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "type": "PAGE_URL",
+                "name": "Page URL"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "type": "PAGE_HOSTNAME",
+                "name": "Page Hostname"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "type": "PAGE_PATH",
+                "name": "Page Path"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "type": "REFERRER",
+                "name": "Referrer"
+            },
+            {
+                "accountId": "6369061907",
+                "containerId": "259975088",
+                "type": "EVENT",
+                "name": "Event"
+            }
+        ],
+        "fingerprint": "1787853705220",
+        "tagManagerUrl": "https://tagmanager.google.com/#/versions/accounts/6369061907/containers/259975088/versions/0?apiLink=version"
+    }
+}
