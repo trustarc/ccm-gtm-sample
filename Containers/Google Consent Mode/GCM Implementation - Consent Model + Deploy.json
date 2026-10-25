@@ -194,7 +194,7 @@
                     {
                         "type": "TEMPLATE",
                         "key": "cmpID",
-                        "value": "domain.tld"
+                        "value": "REPLACE_WITH_YOUR_CMP_ID"
                     },
                     {
                         "type": "TEMPLATE",
