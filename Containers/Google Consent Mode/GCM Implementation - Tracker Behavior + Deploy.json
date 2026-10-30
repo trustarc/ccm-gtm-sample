@@ -83,6 +83,10 @@
                 "tagId": "7",
                 "name": "1. TrustArc CCM - Consent Mode",
                 "type": "cvt_5RFHV",
+                "priority": {
+                    "type": "INTEGER",
+                    "value": "500"
+                },
                 "parameter": [
                     {
                         "type": "TEMPLATE",
@@ -112,7 +116,7 @@
                     {
                         "type": "TEMPLATE",
                         "key": "cmpID",
-                        "value": "domain.tld"
+                        "value": "REPLACE_WITH_YOUR_CMP_ID"
                     },
                     {
                         "type": "TEMPLATE",

@@ -42,7 +42,8 @@
                 "accountId": "6369061907",
                 "containerId": "259975088",
                 "tagId": "9",
-                "name": "3. X Tag",
+                "name": "3. X Tag (Template — Additional Category)",
+                "notes": "Template placeholder demonstrating a third CCM consent category. Duplicate this tag plus its Allow/Block triggers and replace \"X\" with each additional category defined in your CCM notice (levels 2 and 3 are already covered by the Functional and Advertising tags).",
                 "type": "html",
                 "parameter": [
                     {
@@ -270,7 +271,8 @@
                 "accountId": "6369061907",
                 "containerId": "259975088",
                 "triggerId": "7",
-                "name": "Allow Trigger - Level X Consent",
+                "name": "Allow Trigger - Level X Consent (Template)",
+                "notes": "Template placeholder. Fires on the CCM event \"GDPR Pref Allows X\" — rename \"X\" to match an additional consent category your CCM notice defines.",
                 "type": "CUSTOM_EVENT",
                 "customEventFilter": [
                     {
@@ -295,7 +297,8 @@
                 "accountId": "6369061907",
                 "containerId": "259975088",
                 "triggerId": "8",
-                "name": "Block Trigger - Level X Consent",
+                "name": "Block Trigger - Level X Consent (Template)",
+                "notes": "Template placeholder. Blocks firing until CCM's Tracker Consent value permits category \"X\" — rename \"X\" to match the additional category this trigger should gate.",
                 "type": "CUSTOM_EVENT",
                 "customEventFilter": [
                     {
