@@ -1,19 +1,19 @@
 <div align="center">
-<img width="1584" height="396" alt="trustarc-linkedin-top50" src="https://github.com/user-attachments/assets/e11b6ae2-8f1c-4de9-9864-42847ae03474" /><br>
+<img width="300" alt="TrustArc logo" src="https://trustarc.com/wp-content/uploads/2023/11/logo.svg" /><br>
 
 <br><b>🍪 Integrate TrustArc's Cookie Consent Manager with Google Tag Manager.</b><br>
 
-[About](#-about)&nbsp;&nbsp;•&nbsp;&nbsp;[Contents](#-contents)&nbsp;&nbsp;•&nbsp;&nbsp;[Documentation](#-documentation)&nbsp;&nbsp;•&nbsp;&nbsp;[Integration Methodologies & Variable Options](#-integration-methodologies--variable-options)&nbsp;&nbsp;•&nbsp;&nbsp;[Choosing a Container](#-choosing-a-container)&nbsp;&nbsp;•&nbsp;&nbsp;[Quick Start](#-quick-start)<br>
+[About](#about)&nbsp;&nbsp;•&nbsp;&nbsp;[Contents](#contents)&nbsp;&nbsp;•&nbsp;&nbsp;[Documentation](#documentation)&nbsp;&nbsp;•&nbsp;&nbsp;[Integration Methodologies & Variable Options](#integration-methodologies--variable-options)&nbsp;&nbsp;•&nbsp;&nbsp;[Choosing a Container](#choosing-a-container)&nbsp;&nbsp;•&nbsp;&nbsp;[Quick Start](#quick-start)<br>
 
 <hr>
 </div>
 
-## 💡 About
+## About
 
 <p>This repository has been created to provide guidance for TrustArc's CCM integration with Google Tag Manager, in an accessible manner.</p>
 <p>It includes documentation and sample containers for both the Standard and Google Consent Mode implementations, designed to support compliance efforts and reduce implementation efforts.</p>
 
-## 🔍 Contents
+## Contents
 
 <b>&#9484;&nbsp;ccm-gtm-sample</b><br>
 &#9500;&#9472;&nbsp;Containers<br>
@@ -30,7 +30,7 @@
 &#9474;&nbsp;&nbsp;&nbsp;&nbsp;&#9492;&#9472;&nbsp;README.md<br>
 &#9492;&#9472;&nbsp;README.md <i>(this file)</i><br>
 
-## 📄 Documentation
+## Documentation
 
 <p>The documentation provided in this GitHub repo aims to provide our most up to date guidance, in a publicly available environment.</p>
 
@@ -53,7 +53,7 @@ TrustArc's Google Consent Mode documentation hub, covering GCM implementation an
 
 </details>
 
-## ❓ Integration Methodologies & Variable Options
+## Integration Methodologies & Variable Options
 
 While TrustArc's CCM can be integrated using either methodology, their logic and mechanisms differs from one another, so it is important to understand the key differences of them, as well as the different variables which can be used in this process.<br>
 
@@ -91,9 +91,9 @@ Prior to consent being recorded by CCM, the Firing Triggers (Standard Integratio
 
 </details>
 
-## 🧭 Choosing a Container
+## Choosing a Container
 
-<p>Every container in <code>Containers/</code> implements the same CCM integration, split across two choices: which methodology you use, and which consent signal it reads. Pick the file that matches your setup — see <a href="#-integration-methodologies--variable-options">Integration Methodologies & Variable Options</a> above if you're not sure which methodology or signal applies to you.</p>
+<p>Every container in <code>Containers/</code> implements the same CCM integration, split across two choices: which methodology you use, and which consent signal it reads. Pick the file that matches your setup — see <a href="#integration-methodologies--variable-options">Integration Methodologies & Variable Options</a> above if you're not sure which methodology or signal applies to you.</p>
 
 | Integration | Consent Signal | CCM/CMP script already on your site? | Import this file |
 |---|---|---|---|
@@ -114,9 +114,9 @@ The <code>+ Deploy</code> GCM containers configure the <code>TrustArc CMP (Conse
 
 </details>
 
-## 🔧 Quick Start
+## Quick Start
 
-<p>These steps import one of the sample containers into your own GTM account. Use <a href="#-choosing-a-container">Choosing a Container</a> above to pick the right file first.</p>
+<p>These steps import one of the sample containers into your own GTM account. Use <a href="#choosing-a-container">Choosing a Container</a> above to pick the right file first.</p>
 
 <ol>
 <li>In GTM, open the <b>workspace</b> you want to import into, then go to <b>Admin → Import Container</b>.</li>

@@ -13,4 +13,4 @@ Each container includes the `TrustArc CMP (Consent Mode)` template tag, an `Even
 
 **If you import a `+ Deploy` variant**, update the `cmpID` placeholder (`REPLACE_WITH_YOUR_CMP_ID`) on the `TrustArc CCM - Consent Mode` tag with your real CCM/CMP ID before publishing.
 
-See the root [README](../../README.md#-choosing-a-container) for full import steps and which file matches your setup.
+See the root [README](../../README.md#choosing-a-container) for full import steps and which file matches your setup.

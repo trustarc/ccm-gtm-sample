@@ -9,4 +9,4 @@ Sample GTM containers for TrustArc's **Standard Integration** — Firing Trigger
 
 Both containers are otherwise identical: an `Event Generation` tag (listens for CCM consent decisions and pushes `GDPR Pref Allows <level>` events), two real demo tags (`Functional`, `Advertising`), their matching Allow/Block triggers, and a `Template — Additional Category` tag/trigger set as a placeholder for any consent category beyond levels 2 and 3.
 
-See the root [README](../../README.md#-choosing-a-container) for full import steps and which file matches your setup.
+See the root [README](../../README.md#choosing-a-container) for full import steps and which file matches your setup.
